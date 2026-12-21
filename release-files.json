@@ -43,6 +43,14 @@
     "bytes": 890618,
     "sha256": "688d6889a9cbf0e028de396c132eb45b744a6f09d50ed8731fdb771e9a230237"
   },
+  "assets/chapters/rendering.jpg": {
+    "bytes": 81798,
+    "sha256": "82cc68a4929dec768c79a2896c6d106c37c04796d60420ce43e6db77b128cda0"
+  },
+  "assets/chapters/rendering.mp4": {
+    "bytes": 1051756,
+    "sha256": "6fd5d5908ea9c786bc61d6571dffd60296ca42730d86361572469b2ae1fc7e37"
+  },
   "assets/chapters/so101-vial.jpg": {
     "bytes": 46738,
     "sha256": "9650c6145d2eb31d2f8bfab60e17cca3c77fffc32c9598af2bb2e6a4e702c8f5"
@@ -88,12 +96,12 @@
     "sha256": "8f9c6ba0c381cf10ff5f2821f30c3876a63b16553b1378e59ac874ecce9897f3"
   },
   "assets/fovi-dex-explainer.jpg": {
-    "bytes": 293141,
-    "sha256": "d33a3911294c7a775c47425822607458e2ced62f5e3e2f1f5668ace909838648"
+    "bytes": 293158,
+    "sha256": "ea6b24bec104278f2752f16a1a7f773bd55c217ebda1866f020e65b94e6cbd7e"
   },
   "assets/fovi-dex-explainer.mp4": {
-    "bytes": 38941213,
-    "sha256": "1edf7f6099dfa21ead0fb7ac7b56a02ea3e0b2a53307615bf8a1a038df3ad8e7"
+    "bytes": 38940849,
+    "sha256": "9b172f82b0c3ac709ef13095d04d3ac34822a2ccac049255f9eace45b033d261"
   },
   "assets/fovi-dex-explainer.vtt": {
     "bytes": 2091,
@@ -324,8 +332,8 @@
     "sha256": "d81cad044e785d402a5472ac44ff935a06eff90b5f7e3dc65e89ecb323773cb0"
   },
   "chapters.js": {
-    "bytes": 4752,
-    "sha256": "fd5ea272f0e9de967066fdbcfffd11c326a60404b15b32d7ae225a701dfccdad"
+    "bytes": 4746,
+    "sha256": "e1843c7b9119cde9546e1440debd1beb31dc67bab71004aebc78fae32fa4b311"
   },
   "demos.css": {
     "bytes": 4032,
@@ -360,8 +368,8 @@
     "sha256": "09eec78e893a341d5cccb36bd279dcf95a958e99197b950e443775186f167594"
   },
   "index.html": {
-    "bytes": 67114,
-    "sha256": "6d5836484b5e03f2bf30b2ac30890724bc691db5e549f89382b56a39e9871f1e"
+    "bytes": 68229,
+    "sha256": "a8c7d33e35a53379c26cacfed68eda525bbd2683ff77fad934fe3d15fd7954c5"
   },
   "learning-chart.js": {
     "bytes": 9686,
@@ -376,8 +384,8 @@
     "sha256": "64565287b8451d7ff51d78797d948c2264266975763cade5c5c6589eef05ef8a"
   },
   "orbit.css": {
-    "bytes": 11900,
-    "sha256": "a404c595fd662e7001babee9cdfcfeaae72e771e6b61259f4304b7ad98ea66c8"
+    "bytes": 12129,
+    "sha256": "ad67a9157db640afb27021e69a51c3693bf552bea8331bee2e613aca9c53bb40"
   },
   "paired-video.js": {
     "bytes": 6502,
@@ -408,8 +416,8 @@
     "sha256": "97a2cbc83bf9c5900b42eb68adf6e4feba58110e9213b7795adec6593c026201"
   },
   "site-version.json": {
-    "bytes": 5429,
-    "sha256": "b560945ad393ed7c3ef73a43ca44ae17bb89de8232542ec445914ceb93222444"
+    "bytes": 5535,
+    "sha256": "70a2947b34ab9dea3d06fd49a49d56910c30a65432547b7be338014e01fae7cb"
   },
   "site.css": {
     "bytes": 26114,

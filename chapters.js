@@ -9,6 +9,10 @@
   for (const video of document.querySelectorAll("[data-loop]")) {
     const toggle = document.querySelector('.motion[aria-controls="' + video.id + '"]');
     const playLabel = toggle?.getAttribute("aria-label");
+    if (toggle) {
+      video.controls = false;
+      toggle.hidden = false;
+    }
     let visible = false, pausedByUser = false, autoPause = false;
     function sync() {
       video.loop = !motion.matches;
@@ -79,8 +83,6 @@
   const video = document.querySelector(".sweep-copy video");
   // Native controls cover both the dial and the score on small screens.
   const slider = document.querySelector(".sweep-film input");
-  video.controls = false;
-  document.querySelector(".sweep-film button").hidden = false;
   video.addEventListener("loadedmetadata", () => {
     slider.max = video.duration;
     slider.hidden = false;
