@@ -39,6 +39,16 @@ html,body,#site-content,#site-loader,.section,.tinted,.masthead,.reference-mobil
 .ending-paper-title{display:block}
 .paper-ending .authors{margin:0 auto 24px;max-width:1000px;justify-content:center}
 .paper-ending>p{color:var(--muted);margin:18px 0 28px}
+#citation{max-width:840px;margin:clamp(36px,5vw,64px) auto 0;text-align:left;scroll-margin-top:90px}
+.citation-header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:12px}
+.citation-header h3{font-size:22px;letter-spacing:-.02em;margin:0}
+#copy-citation{border:1px solid var(--line);border-radius:24px;background:var(--wash);color:var(--blue);font:inherit;font-weight:700;font-size:14px;min-height:40px;padding:8px 16px;cursor:pointer}
+#copy-citation:hover{border-color:var(--blue)}
+#citation pre{margin:0;border-radius:14px;border:1px solid var(--line);background:var(--wash);padding:clamp(14px,2vw,24px);white-space:pre-wrap;overflow-wrap:anywhere}
+#bibtex{font:clamp(12px,1.2vw,14px)/1.65 ui-monospace,monospace;color:var(--ink);user-select:all}
+@media(max-width:840px){
+  #bibtex span{display:inline-block;vertical-align:top;width:calc(100% - 2ch);white-space:normal}
+}
 .reference-site{--reference-right:44px}
 .reference-site .reference-context{display:none}
 .reference-site .reference-header .reference-edition{display:none}
@@ -68,3 +78,19 @@ html,body,#site-content,#site-loader,.section,.tinted,.masthead,.reference-mobil
 .example-world{display:flex;justify-content:space-between;gap:12px}.example-world span{font-weight:400;color:var(--muted)}
 .example-navigation{flex-wrap:wrap}.example-navigation select{max-width:260px}
 @media(max-width:800px){.example-navigation label:first-child{width:100%}.example-navigation label:first-child select{flex:1}.example-navigation select{max-width:210px}.example-navigation label[for=example-select]{flex:1;min-width:0}.example-navigation #example-select{max-width:100%;width:100%;min-width:0}.example-navigation #example-position{margin:0}}
+
+/* The manuscript overview is the opening still of the film player. */
+.explainer-film .film-intro{display:none}
+.explainer-film.awaiting-play .film-intro{display:block;width:100%;height:auto;cursor:pointer}
+.explainer-film.awaiting-play video{display:none}
+.explainer-film.awaiting-play>button{position:static;display:block;transform:none;margin:28px auto 0;padding:12px 24px}
+.explainer-film.awaiting-play figcaption{margin-top:8px}
+.explainer-film.awaiting-play figcaption a{margin-inline:6px}
+
+#scalability{margin:50px auto 0;padding-top:42px;border-top:1px solid var(--line)}
+#scalability h3{margin-bottom:22px;font-size:clamp(24px,3vw,34px);letter-spacing:-.035em}
+#scale-video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;background:#122034}
+@media(max-width:640px){
+  #scalability{margin-top:32px;padding-top:27px}
+  .hero{padding-bottom:36px}
+}

@@ -1,0 +1,55 @@
+#calibration{scroll-margin-top:8px}
+#lens-lab{--measured:#00765e;--approx:#a54e00;background:var(--wash);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2vw,30px)}
+.night #lens-lab{--measured:#65f6ce;--approx:#ffba61}
+.lens-heading h3{margin:0 0 6px;font-size:25px;line-height:1.2}
+#lens-lab p{font-size:16px;line-height:1.55;color:var(--muted);margin:0;text-wrap:pretty}
+.lens-equation{display:flex;align-items:center;gap:26px;margin-top:18px;border-block:1px solid var(--line);padding:15px 0}
+.lens-equation math{font-size:26px;color:var(--measured);flex:none;margin-inline:12px}
+.lens-equation mi[mathvariant="bold"]{text-transform:none;font-weight:700}
+.lens-equation :is(b,var,sub){font-family:Georgia,serif;color:var(--ink)}
+.lens-equation sub{font-style:italic;line-height:0}
+.lens-tools,.lens-summary{display:flex;align-items:center;gap:14px}
+.lens-tools{justify-content:space-between;margin:14px 0 18px;font-size:15px;color:var(--ink)}
+#lens-lab button{background:none!important;border:0;line-height:1.3;font-family:inherit;font-weight:700;font-size:15px;color:var(--blue);cursor:pointer;padding:10px 15px}
+#lens-lab #lens-center{flex:none;padding-inline:0}
+#lens-lab button:hover{text-decoration:underline}
+.lens-views{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:clamp(15px,2.5vw,36px);align-items:start}
+.lens-views figure{margin:0;min-width:0}
+.lens-views figcaption{font-size:16px;font-weight:700;text-align:center;margin:0 0 12px;color:var(--ink);line-height:1.4}
+.lens-views figure:first-child figcaption{display:flex;align-items:center;justify-content:space-between}
+.lens-views figcaption span{font-size:14px;color:var(--muted);font-weight:400}
+#lens-lab .measured{color:var(--measured)}#lens-lab .approx{color:var(--approx)}
+.lens-views :is(.measured,.approx):before{content:"";display:inline-block;width:24px;border-top:2px solid;margin:0 8px 5px 0}
+.lens-views .approx:before{border-top-style:dashed}
+.lens-views canvas{width:100%;height:auto;display:block}
+.lens-views canvas:not(#lens-source){border-radius:50%;image-rendering:pixelated;background:#000}
+#lens-source{touch-action:none;cursor:crosshair;border-radius:9px}
+.lens-summary{gap:30px;margin:24px auto 0;padding:18px 0;border-block:1px solid var(--line)}
+.lens-summary div{flex:none;color:var(--muted);font-size:14px}
+.lens-summary output{font-size:32px;display:block;color:var(--approx);font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums}
+#lens-lab #lens-more{padding:16px 0 0}
+#lens-more:after{content:" ＋"}#lens-more[aria-expanded=true]:after{content:" −"}
+#lens-values{padding-top:16px}
+#lens-lab #lens-values p+p{margin-top:12px}
+#lens-values dl{display:grid;grid-template-columns:auto 1fr;gap:6px 25px;font-size:15px}
+#lens-values dt{color:var(--muted)}#lens-values dd{margin:0;font-variant-numeric:tabular-nums}
+@media(max-width:850px){
+  .lens-equation{flex-direction:column;gap:10px}
+  .lens-equation math{font-size:23px}
+  .lens-views{grid-template-columns:1fr 1fr}
+  .lens-views figure:first-child{grid-column:1/-1}
+  .lens-summary{align-items:start;flex-direction:column;gap:10px}
+  .lens-summary div{display:flex;gap:14px;align-items:center}
+  #lens-lab p{font-size:15px}
+}
+@media(max-width:550px){
+  #sampling .view-switch{display:grid;grid-template-columns:repeat(3,1fr);border-radius:15px;gap:0}
+  #sampling .view-switch button{border-radius:11px;padding:8px 5px;height:100%;text-wrap:balance}
+  #lens-lab button{font-size:13px;padding:9px 7px}
+  .lens-tools{gap:12px;font-size:13px}.lens-views figcaption{font-size:14px}
+  .lens-views figcaption span{font-size:12px}
+  .lens-views :is(.measured,.approx):before{width:14px;margin-right:4px}
+  #lens-values dl{grid-template-columns:auto;gap:0}
+  #lens-values dd{margin:0 0 8px}
+  .lens-summary output{font-size:26px;white-space:nowrap}
+}

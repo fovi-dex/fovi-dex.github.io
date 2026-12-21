@@ -1,111 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.500
-Foveated perception for dexterous manipulation.
-Watch the robot's actual compact foveated
+00:00:00.000 --> 00:00:04.000
+FOVI-Dex. Learning dexterous manipulation with
+foveated vision.
 
-00:00:03.500 --> 00:00:07.000
-observation as it grasps the requested object.
+00:00:04.000 --> 00:00:10.000
+The robot learned to grasp in simulation without
+human demonstrations. Watch its view on the right.
 
-00:00:07.000 --> 00:00:09.500
-Learning robot control directly from perception is
-challenging. Simulation can massively scale
+00:00:10.000 --> 00:00:14.368
+Isaac Lab’s Foveated Camera renders detail where
+the policy looks.
 
-00:00:09.500 --> 00:00:12.000
-learning experience, but high-resolution
-perception remains costly. Four GPUs struggle;
-eight
+00:00:14.368 --> 00:00:19.000
+In training, this view takes 16,384 rays per frame
+instead of 144,000.
 
-00:00:12.000 --> 00:00:14.500
-improve learning, yet zero-shot transfer reaches
-only 24 percent success in 50 robot trials.
+00:00:19.000 --> 00:00:23.000
+Turn up foveation for sharper detail with the same
+128 × 128 grid.
 
-00:00:14.500 --> 00:00:17.000
-Training curves show time in the success region,
-not episode success.
+00:00:23.000 --> 00:00:25.849
+The wide-angle fisheye spans about 155°
+horizontally.
 
-00:00:17.000 --> 00:00:20.667
-But not every pixel needs equal attention.
-Foveation provides detail and context at minimal
+00:00:25.849 --> 00:00:29.935
+At deployment, fovi samples from the foveated grid
+to form the policy input.
 
-00:00:20.667 --> 00:00:24.333
-computational cost. The sampling grid and compact
-image transform together from uniform to foveated,
+00:00:29.935 --> 00:00:33.000
+Moving the grid shifts gaze while the camera stays
+still.
 
-00:00:24.333 --> 00:00:28.000
-with the same 128 by 128 output size.
+00:00:33.000 --> 00:00:36.611
+Cross-attention combines 64 visual tokens with the
+instruction.
 
-00:00:28.000 --> 00:00:33.333
-Render the foveated view directly. Each output
-pixel launches a ray into a standard five-object
+00:00:36.611 --> 00:00:38.962
+The LSTM also uses touch and robot state.
 
-00:00:33.333 --> 00:00:38.667
-clutter scene from the calibrated camera. Rays
-reveal the matched native RTX observation.
-Rotating
+00:00:38.962 --> 00:00:42.000
+The policy steers gaze and controls the arm and
+hand.
 
-00:00:38.667 --> 00:00:44.000
-the observation camera changes both the ray bundle
-and the RTX image.
+00:00:42.000 --> 00:00:44.373
+208 vs. 1,248 environments per GPU.
 
-00:00:44.000 --> 00:00:46.667
-Efficient perception enables faster and more
-diverse training. A compact observation enables
-six
+00:00:44.373 --> 00:00:50.000
+Foveation fits 6× as many, with 4.4× the training
+FPS and 8.9× fewer vision tokens.
 
-00:00:46.667 --> 00:00:49.333
-times as many parallel environments and 8.9 times
-fewer visual tokens. Full training runs achieve
+00:00:50.000 --> 00:00:54.106
+These curves show mean time at goal over 72 hours
+of training.
 
-00:00:49.333 --> 00:00:52.000
-4.4 times the throughput.
+00:00:54.106 --> 00:01:00.000
+Foveation learns faster at both GPU budgets and
+also beats uniform sampling at 128 × 128.
 
-00:00:52.000 --> 00:00:53.500
-More GPUs. Consistently higher throughput.
-Measured full-run training throughput scales
-nearly
+00:01:00.000 --> 00:01:02.432
+The real robot gets no extra training.
 
-00:00:53.500 --> 00:00:55.000
-linearly from four to eight L40S GPUs. Foveation
-maintains approximately 4.4 times the throughput
-of
+00:01:02.432 --> 00:01:08.000
+Successes in 50 trials were 39 for foveated, 13
+for uniform active and 12 for high-res.
 
-00:00:55.000 --> 00:00:56.500
-uniform high resolution at both budgets. Points
-are means of three seeds, with fixed environments
+00:01:08.000 --> 00:01:14.000
+Humanoid vision. Galbot G1 coordinates its eyes
+and neck for binocular 3D gaze control.
 
-00:00:56.500 --> 00:00:58.000
-per GPU.
+00:01:14.000 --> 00:01:18.000
+A learned stereo policy picks up the cow with the
+left arm.
 
-00:00:58.000 --> 00:01:02.000
-Better training from the same or less compute.
-Return to the four- and eight-GPU high-resolution
+00:01:18.000 --> 00:01:25.000
+In this community example, the SO-101 reads a vial
+number and finds the matching slot.
 
-00:01:02.000 --> 00:01:06.000
-curves, then add foveated learning at both
-budgets. Foveation also outperforms the matched
-low-
-
-00:01:06.000 --> 00:01:10.000
-resolution active baseline. Curves show three-seed
-mean success-region occupancy over training time.
-
-00:01:10.000 --> 00:01:14.333
-Zero-shot sim-to-real transfer. Foveated vision
-achieves 78 percent success over 50 robot trials,
-
-00:01:14.333 --> 00:01:18.667
-versus 26 percent for uniform active and 24
-percent for uniform high resolution. Simulation
-success
-
-00:01:18.667 --> 00:01:23.000
-is 87.6 percent over 2,000 trials.
-
-00:01:23.000 --> 00:01:26.000
-FOVI-Dex. Foveation enables efficient perceptive
-learning of dexterous manipulation in simulation.
-
-00:01:26.000 --> 00:01:29.000
-Dex Manipulation Workshop, 10th Conference on
-Robot Learning (CoRL 2026), Austin TX, USA.
+00:01:25.000 --> 00:01:30.000
+Dex workflows and the SO-101 example in
+isaaclab_demos are coming soon.

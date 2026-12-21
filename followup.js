@@ -3,6 +3,11 @@
 (() => {
   const $=id=>document.getElementById(id),data=window.FOVI_FOLLOWUP;
   const {models,create,latest,commonWindow,pointsWithin,summarizeSeeds,summaryReadout}=window.FoviCharts;
+  if(document.documentElement.classList.contains("night")){
+    models.foveated.color="#81c4ff";
+    models.active.color="#d5acff";
+    models.highres.color="#65e6c4";
+  }
   const modelIds=["foveated","active","highres"];
   const cases={five:{objects:5,gpus:[4,8],label:"Five-object clutter · four vs. eight GPUs"}};
   const state={view:"five",metric:"isr",seed:"mean",axis:"hours",enabled:new Set(modelIds),time:null,currentRuns:[]};

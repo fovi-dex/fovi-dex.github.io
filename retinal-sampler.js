@@ -6,7 +6,9 @@ window.FoviRetinalSampler = (() => {
   const {camera,nativeDirection,project,unproject,rotation}=window.FoviCameraGeometry;
   function create({data,width,height}){
     if(data.length!==width*height*4)throw new Error("Expected an RGBA source image");
-    function render(side,fraction,fixation){
+    // The calibration comparison varies only the last ray-to-pixel mapping.
+    // Use it for both displayed sample centers and the four pooled subpixels.
+    function render(side,fraction,fixation,projection=null){
       if(!Number.isInteger(side)||side<2||!Number.isFinite(fraction)||fraction<=0)throw new Error("Invalid retinal grid");
       const matrix=rotation(unproject(...fixation));
       const raster=new Uint8ClampedArray(side*side*4),samples=[];
@@ -14,7 +16,7 @@ window.FoviRetinalSampler = (() => {
       function map(x,y){
         const d=nativeDirection(x,y,fraction),local=[d[0],-d[1],-d[2]];
         const ray=matrix.map(a=>a[0]*local[0]+a[1]*local[1]+a[2]*local[2]);
-        return {local,ray,pixel:project(ray)};
+        return {local,ray,pixel:projection ? projection(ray,local) : project(ray)};
       }
       for(let row=0;row<side;row++)for(let col=0;col<side;col++){
         const x=2*(col+.5)/side-1,y=1-2*(row+.5)/side,offset=4*(row*side+col);

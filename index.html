@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="night">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="FOVI-Dex: efficient perceptive robot learning through foveated rendering, active vision, and dexterous manipulation. Explore the method and watch simulation and real-robot demonstrations.">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#060f1e">
   <meta property="og:title" content="FOVI-Dex · Foveated perception for dexterous manipulation">
   <meta property="og:description" content="Foveated rendering and perception for language-directed dexterous manipulation.">
   <meta property="og:type" content="website">
@@ -42,7 +42,7 @@
 .loading-failed .loading-mark i{animation:none;border-color:#b28c9b44}
 @keyframes loading-focus{0%,100%{transform:scale(.96);opacity:.65}50%{transform:scale(1);opacity:1}}
 @media(prefers-reduced-motion:reduce){.loading-mark i{animation:none}#loading-progress::-webkit-progress-value{transition:none}}</style>
-  <script>window.FOVI_BUILD={"build": "80e6388a6d014eae", "assets": {"assets/architecture.svg": "cf01a6026eaa7f0c", "assets/fonts/LICENSE": "1e6ccc54aa0b0aa4", "assets/fonts/Lato-Bold.ttf": "bf1b8130069b44b9", "assets/foveation_sweep_best.svg": "1ca7a141c3b6899d", "assets/fovi-dex-explainer-transcript.html": "d652f80b0e908646", "assets/fovi-dex-explainer.jpg": "4c9a62915e8821fa", "assets/fovi-dex-explainer.mp4": "715f3e4e7def1f9d", "assets/fovi-dex-explainer.vtt": "d497b22bc85ccaa1", "assets/grasp-scene.png": "45f1ee11f4be01c6", "assets/licenses/three.txt": "8b378ebe60e2fe50", "assets/observations-v5-active.png": "335a88fef23fd8de", "assets/observations-v5-foveated.png": "d9dc996014aea6e0", "assets/observations-v5-highres.png": "0921557bbcb092a9", "assets/paper.pdf": "1f8b5946a902e371", "assets/rendering-meshes.json.gz": "038d6d7c297974d4", "assets/rendering-scene.json": "48e0a503af1db1b1", "assets/swaps_success.svg": "e0989e758f177c7d", "assets/training-results.js": "382ca349d6439d1a", "assets/videos/foveated_active-00-real.jpg": "bf8d4d76f465985e", "assets/videos/foveated_active-00-real.mp4": "48ce4b8b62434f3f", "assets/videos/foveated_active-00-sim.jpg": "181fe36f3a640fc4", "assets/videos/foveated_active-00-sim.mp4": "95553db135b3d7fe", "assets/videos/foveated_active-01-real.jpg": "f832d978084fecba", "assets/videos/foveated_active-01-real.mp4": "fbe9efb4e0ac5a55", "assets/videos/foveated_active-01-sim.jpg": "34f010403993400c", "assets/videos/foveated_active-01-sim.mp4": "7272def02ca6b6e3", "assets/videos/foveated_active-09-real.jpg": "09dee708ebf66038", "assets/videos/foveated_active-09-real.mp4": "718921de2c98fcd2", "assets/videos/foveated_active-09-sim.jpg": "2ed29b37b0d5bc5f", "assets/videos/foveated_active-09-sim.mp4": "952eee6543549096", "assets/videos/foveated_active-10-real.jpg": "0ef7d17144896953", "assets/videos/foveated_active-10-real.mp4": "e5acdafa8b9ea98b", "assets/videos/foveated_active-10-sim.jpg": "0891c701517914d8", "assets/videos/foveated_active-10-sim.mp4": "d9b0e86bb3be0b35", "assets/videos/foveated_active-12-real.jpg": "d48edaab021a3b3c", "assets/videos/foveated_active-12-real.mp4": "16f5cffd6c0f3b2f", "assets/videos/foveated_active-12-sim.jpg": "3b043adb8be62a8c", "assets/videos/foveated_active-12-sim.mp4": "c05ec08b5297e08b", "assets/videos/foveated_active-18-real.jpg": "06c082eb2e379833", "assets/videos/foveated_active-18-real.mp4": "bed6d50ce5b16b12", "assets/videos/foveated_active-18-sim.jpg": "36444984ba82ce51", "assets/videos/foveated_active-18-sim.mp4": "947e89f64da338ed", "assets/videos/foveated_active-31-real.jpg": "d66628ce2f17631d", "assets/videos/foveated_active-31-real.mp4": "42e2ca609351ccf2", "assets/videos/foveated_active-31-sim.jpg": "7e4d921641a8d486", "assets/videos/foveated_active-31-sim.mp4": "ce234f4b09c28f2a", "assets/videos/foveated_active-33-real.jpg": "f4ce62edcb95b40e", "assets/videos/foveated_active-33-real.mp4": "3bb922322f53b870", "assets/videos/foveated_active-33-sim.jpg": "ffa73c87589c2f82", "assets/videos/foveated_active-33-sim.mp4": "c10c6859c4076698", "assets/videos/foveated_active-40-real.jpg": "b4c20bb873b4d63f", "assets/videos/foveated_active-40-real.mp4": "1c5f01df5cdb00d1", "assets/videos/foveated_active-40-sim.jpg": "ed0a4e6f175ead5b", "assets/videos/foveated_active-40-sim.mp4": "0a593c8075fc9f5d", "assets/videos/foveated_active-49-real.jpg": "fea607f9d4e4cd2a", "assets/videos/foveated_active-49-real.mp4": "d51014523650c6a4", "assets/videos/foveated_active-49-sim.jpg": "c3d849400d857ecb", "assets/videos/foveated_active-49-sim.mp4": "6d1ca48feee5a138", "camera-geometry.js": "5c8a9ef3f176efef", "editorial.css": "35b7921e0111704f", "explainer-player.js": "ad3d15ec02eaca12", "favicon.svg": "ddaac31e23c8d63a", "followup.css": "2b9a8c9ee7379688", "followup.js": "16ace2838d7a172f", "learning-chart.js": "d027b57a168ae6a6", "paired-video.js": "01c7897132d633d2", "ray-scene.js": "1dbfbc2094275f2e", "rendering.css": "c242ba4a54309217", "rendering.js": "ce37e0d3c56a537b", "representative-videos.js": "22fb68dd417d8e1d", "result-highlights.css": "692c429805aee50b", "retinal-sampler.js": "d74cab7b5424b107", "sampling.js": "34ca586268522ca0", "site.css": "00e22740b641d4db", "site.js": "b95a392667b026a8", "story.css": "9ae7e261aa2602e7", "webgl-scene.js": "a1dee905e919d749"}};
+  <script>window.FOVI_BUILD={"build": "642bc0219cd6a9ff", "assets": {"assets/chapters/deployment.jpg": "8ec168e153b8d613", "assets/chapters/deployment.mp4": "5fb849cbd839bd95", "assets/chapters/dial.jpg": "176970f8dbb25a97", "assets/chapters/dial.mp4": "80b8e10234ca2ede", "assets/chapters/grasp.jpg": "e9ecc2e93b6e10c1", "assets/chapters/grasp.mp4": "bf6695522475afa7", "assets/chapters/policy.jpg": "179175696ed38dc2", "assets/chapters/policy.mp4": "688d6889a9cbf0e0", "assets/chapters/so101-vial.jpg": "9650c6145d2eb31d", "assets/chapters/so101-vial.mp4": "318c10beeb970c99", "assets/demos/galbot-clutter.jpg": "877889746cadd593", "assets/demos/galbot-clutter.mp4": "237f2969172d4424", "assets/demos/humanoid-vision.jpg": "438ee057fb95404e", "assets/demos/humanoid-vision.mp4": "66f613203bf04759", "assets/fonts/LICENSE": "1e6ccc54aa0b0aa4", "assets/fonts/Lato-Bold.ttf": "bf1b8130069b44b9", "assets/fonts/Lato-Heavy.ttf": "4ce7ec20cd9c391b", "assets/fonts/Lato-Regular.ttf": "6f6940be0835c3dd", "assets/fovi-dex-explainer-transcript.html": "8f9c6ba0c381cf10", "assets/fovi-dex-explainer.jpg": "d33a3911294c7a77", "assets/fovi-dex-explainer.mp4": "1edf7f6099dfa21e", "assets/fovi-dex-explainer.vtt": "7ae30481536d5d77", "assets/fovidex-scale.jpg": "1c3afda0acec6541", "assets/fovidex-scale.mp4": "c72bccb8baf413a4", "assets/fovidex-scale.vtt": "4d0206e0eb34a777", "assets/fovidex_dec26.pdf": "0f1a5282d7189000", "assets/grasp-scene.png": "45f1ee11f4be01c6", "assets/hero.svg": "7295832729d5ad87", "assets/night-architecture.svg": "400485eeb92e305c", "assets/night-foveation_sweep_best.svg": "28cf6bbeca7b1f70", "assets/night-hero.svg": "a969b298c4ba7230", "assets/night-swaps_success.svg": "748c91d8ad435daa", "assets/observations-v5-active.png": "335a88fef23fd8de", "assets/observations-v5-foveated.png": "d9dc996014aea6e0", "assets/observations-v5-highres.png": "0921557bbcb092a9", "assets/paper.pdf": "0f1a5282d7189000", "assets/training-results.js": "382ca349d6439d1a", "assets/videos/foveated_active-00-real.jpg": "bf8d4d76f465985e", "assets/videos/foveated_active-00-real.mp4": "48ce4b8b62434f3f", "assets/videos/foveated_active-00-sim.jpg": "181fe36f3a640fc4", "assets/videos/foveated_active-00-sim.mp4": "95553db135b3d7fe", "assets/videos/foveated_active-01-real.jpg": "f832d978084fecba", "assets/videos/foveated_active-01-real.mp4": "fbe9efb4e0ac5a55", "assets/videos/foveated_active-01-sim.jpg": "34f010403993400c", "assets/videos/foveated_active-01-sim.mp4": "7272def02ca6b6e3", "assets/videos/foveated_active-09-real.jpg": "09dee708ebf66038", "assets/videos/foveated_active-09-real.mp4": "718921de2c98fcd2", "assets/videos/foveated_active-09-sim.jpg": "2ed29b37b0d5bc5f", "assets/videos/foveated_active-09-sim.mp4": "952eee6543549096", "assets/videos/foveated_active-10-real.jpg": "0ef7d17144896953", "assets/videos/foveated_active-10-real.mp4": "e5acdafa8b9ea98b", "assets/videos/foveated_active-10-sim.jpg": "0891c701517914d8", "assets/videos/foveated_active-10-sim.mp4": "d9b0e86bb3be0b35", "assets/videos/foveated_active-12-real.jpg": "d48edaab021a3b3c", "assets/videos/foveated_active-12-real.mp4": "16f5cffd6c0f3b2f", "assets/videos/foveated_active-12-sim.jpg": "3b043adb8be62a8c", "assets/videos/foveated_active-12-sim.mp4": "c05ec08b5297e08b", "assets/videos/foveated_active-18-real.jpg": "06c082eb2e379833", "assets/videos/foveated_active-18-real.mp4": "bed6d50ce5b16b12", "assets/videos/foveated_active-18-sim.jpg": "36444984ba82ce51", "assets/videos/foveated_active-18-sim.mp4": "947e89f64da338ed", "assets/videos/foveated_active-31-real.jpg": "d66628ce2f17631d", "assets/videos/foveated_active-31-real.mp4": "42e2ca609351ccf2", "assets/videos/foveated_active-31-sim.jpg": "7e4d921641a8d486", "assets/videos/foveated_active-31-sim.mp4": "ce234f4b09c28f2a", "assets/videos/foveated_active-33-real.jpg": "f4ce62edcb95b40e", "assets/videos/foveated_active-33-real.mp4": "3bb922322f53b870", "assets/videos/foveated_active-33-sim.jpg": "ffa73c87589c2f82", "assets/videos/foveated_active-33-sim.mp4": "c10c6859c4076698", "assets/videos/foveated_active-40-real.jpg": "b4c20bb873b4d63f", "assets/videos/foveated_active-40-real.mp4": "1c5f01df5cdb00d1", "assets/videos/foveated_active-40-sim.jpg": "ed0a4e6f175ead5b", "assets/videos/foveated_active-40-sim.mp4": "0a593c8075fc9f5d", "assets/videos/foveated_active-49-real.jpg": "fea607f9d4e4cd2a", "assets/videos/foveated_active-49-real.mp4": "d51014523650c6a4", "assets/videos/foveated_active-49-sim.jpg": "c3d849400d857ecb", "assets/videos/foveated_active-49-sim.mp4": "6d1ca48feee5a138", "camera-geometry.js": "d81cad044e785d40", "chapters.js": "fd5ea272f0e9de96", "demos.css": "a4afa415cf4b4c16", "demos.js": "0abc15c8475c8c0f", "editorial.css": "3e9954eadfc11cdd", "explainer-player.js": "7073fd0f58d637c8", "favicon.svg": "ddaac31e23c8d63a", "followup.css": "2b9a8c9ee7379688", "followup.js": "52c4f86a9660fe03", "hemisphere-view.js": "09eec78e893a341d", "learning-chart.js": "d027b57a168ae6a6", "lens.css": "fcdfd99a1f4e8ad1", "lens.js": "64565287b8451d7f", "orbit.css": "a404c595fd662e70", "paired-video.js": "01c7897132d633d2", "representative-videos.js": "22fb68dd417d8e1d", "result-highlights.css": "39759dd5e6fadfdf", "retinal-sampler.js": "b46ff797d38a1963", "sampling-geometry.css": "f2537ea0dad7a5d7", "sampling-sphere.js": "f03f29d15b2ee87e", "sampling.js": "97a2cbc83bf9c590", "site.css": "00e22740b641d4db", "site.js": "b95a392667b026a8", "story.css": "9ae7e261aa2602e7"}};
 "use strict";
 
 (() => {
@@ -51,7 +51,6 @@
     ["version",["data","Checking for the latest release…"]],
     ["scripts",["data","Loading learning curves and controls…"]],
     ["sampling",["methods","Preparing the sampling viewer…"]],
-    ["rendering",["methods","Preparing the rendering viewer…"]],
     ["figures",["figures","Loading the figures…"]],
     ["videos",["videos","Loading the complete policy recordings…"]],
   ]);
@@ -139,24 +138,29 @@
 })();</script>
   <link rel="icon" href="favicon.svg?v=ddaac31e23c8d63a" type="image/svg+xml">
   <link rel="stylesheet" href="site.css?v=00e22740b641d4db">
-  <link rel="stylesheet" href="rendering.css?v=c242ba4a54309217">
   <link rel="stylesheet" href="followup.css?v=2b9a8c9ee7379688">
   <link rel="stylesheet" href="story.css?v=9ae7e261aa2602e7">
-  <link rel="stylesheet" href="result-highlights.css?v=692c429805aee50b">
+  <link rel="stylesheet" href="result-highlights.css?v=39759dd5e6fadfdf">
   <script defer src="assets/training-results.js?v=382ca349d6439d1a"></script>
   <script defer src="learning-chart.js?v=d027b57a168ae6a6"></script>
-  <script defer src="camera-geometry.js?v=5c8a9ef3f176efef"></script>
-  <script defer src="ray-scene.js?v=1dbfbc2094275f2e"></script>
-  <script defer src="webgl-scene.js?v=a1dee905e919d749"></script>
-  <script defer src="retinal-sampler.js?v=d74cab7b5424b107"></script>
-  <script defer src="sampling.js?v=34ca586268522ca0"></script>
-  <script defer src="rendering.js?v=ce37e0d3c56a537b"></script>
+  <script defer src="camera-geometry.js?v=d81cad044e785d40"></script>
+  <script defer src="retinal-sampler.js?v=b46ff797d38a1963"></script>
+  <script defer src="hemisphere-view.js?v=09eec78e893a341d"></script>
+  <script defer src="sampling-sphere.js?v=f03f29d15b2ee87e"></script>
+  <script defer src="lens.js?v=64565287b8451d7f"></script>
+  <script defer src="sampling.js?v=97a2cbc83bf9c590"></script>
   <script defer src="paired-video.js?v=01c7897132d633d2"></script>
-  <script defer src="explainer-player.js?v=ad3d15ec02eaca12"></script>
+  <script defer src="explainer-player.js?v=7073fd0f58d637c8"></script>
   <script defer src="representative-videos.js?v=22fb68dd417d8e1d"></script>
   <script defer src="site.js?v=b95a392667b026a8"></script>
-  <script defer src="followup.js?v=16ace2838d7a172f"></script>
-  <link rel="stylesheet" href="editorial.css?v=35b7921e0111704f">
+  <script defer src="followup.js?v=52c4f86a9660fe03"></script>
+  <link rel="stylesheet" href="editorial.css?v=3e9954eadfc11cdd">
+  <link rel="stylesheet" href="sampling-geometry.css?v=f2537ea0dad7a5d7">
+  <link rel="stylesheet" href="demos.css?v=a4afa415cf4b4c16">
+  <script defer src="demos.js?v=0abc15c8475c8c0f"></script>
+  <link rel="stylesheet" href="orbit.css?v=a404c595fd662e70">
+  <script defer src="chapters.js?v=fd5ea272f0e9de96"></script>
+  <link rel="stylesheet" href="lens.css?v=fcdfd99a1f4e8ad1">
 </head>
 <body>
 <section id="site-loader" aria-labelledby="loading-title" aria-describedby="loading-message" aria-busy="true">
@@ -165,7 +169,7 @@
     <p class="loading-wordmark">FOVI<span>-Dex</span></p>
     <h1 id="loading-title">Loading FOVI-Dex</h1>
     <p id="loading-message" role="status" aria-live="polite">Loading figures and recordings.</p>
-    <progress id="loading-progress" max="6" value="0" aria-label="Website preparation"></progress>
+    <progress id="loading-progress" max="5" value="0" aria-label="Website preparation"></progress>
     <div class="loading-stages" aria-hidden="true"><span data-loading-group="data">Results</span><span data-loading-group="methods">Methods</span><span data-loading-group="figures">Figures</span><span data-loading-group="videos">Recordings</span></div>
     <button id="loading-retry" type="button" hidden>Reload fresh content ↻</button>
     <p class="loading-error" id="loading-error" hidden></p>
@@ -174,31 +178,56 @@
 <a class="skip-link" href="#sampling">Skip to content</a>
 <header class="masthead">
   <a class="wordmark" href="#top" aria-label="FOVI-Dex home"><img src="favicon.svg?v=ddaac31e23c8d63a" width="27" height="27" alt="">FOVI<span>-Dex</span></a>
-  <nav aria-label="Page sections"><a href="#sampling">Foveation</a><a href="#results">Results</a><a href="#real-world">Sim2real</a><a href="#methods">Methods</a></nav>
+  <nav aria-label="Page sections"><a href="#sampling">Foveation</a><a href="#results">Results</a><a href="#real-world">Sim2real</a><a href="#methods">Methods</a><a href="#code">Code<span> &amp; demos</span></a></nav>
   <div class="reading-progress" aria-hidden="true"></div>
 </header>
 <main id="top">
   <section class="hero wrap" aria-labelledby="project-title">
-    <h1 id="project-title" class="project-wordmark">FOVI<span>-Dex</span></h1>
-    <p class="paper-title">Foveation enables efficient perceptive learning<br class="desktop-break"> of dexterous manipulation in simulation</p>
-    <p class="hero-training">No human demonstrations. No state-based policy pretraining or distillation.<br>Learn in simulation. Transfer zero-shot to the real robot.</p>
+    <div class="opener">
+      <div class="opener-visual">
+        <video id="grasp-film" data-loop muted playsinline loop preload="none" poster="assets/chapters/grasp.jpg?v=e9ecc2e93b6e10c1" src="assets/chapters/grasp.mp4?v=bf6695522475afa7" aria-label="Real Rizon–Sharpa grasps with the synchronized retinal view inset"></video>
+        <button type="button" class="motion" aria-controls="grasp-film" aria-label="Play grasp examples"></button>
+      </div>
+      <div class="opener-copy">
+        <h1 id="project-title" class="project-wordmark">FOVI<span>-Dex</span></h1>
+        <p class="paper-title">Foveation enables efficient perceptive learning of dexterous manipulation in simulation</p>
+        <p class="hero-training">Trained in simulation without human demonstrations. Deployed on the real robot without fine-tuning.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#opening"><svg viewBox="0 0 16 16" width="14" aria-hidden="true"><path fill="currentColor" d="M2 1v14l12-7z"/></svg>Watch the film <span>1:30</span></a>
+          <a class="button" href="assets/fovidex_dec26.pdf?v=0f1a5282d7189000" target="_blank" rel="noopener">Paper ↗</a>
+          <a class="button" href="#code">Code &amp; demos ↓</a>
+        </div>
+      </div>
+    </div>
+    <div class="credits">
 <div class="authors" aria-label="Authors">
       <a href="mailto:nblauch@nvidia.com">Nicholas M. Blauch<sup>†</sup></a><span>Nicolas Moenne-Loccoz</span><span>Jayjun Lee</span><span>Patrick Yin</span><span>Asif Rana</span><span>Mohak Bhardwaj</span><span>Jessica Yin</span><span>Sam Mady</span><span>Marilyn Reeb</span><span>Karl Van Wyk</span><span>Nathan Ratliff</span><span>Jae-Hyun Jung</span><span>Ruth Rosenholtz</span><span>Ankur Handa</span><span>Gavriel State</span>
-    </div>    <p class="affiliation">Dex Manipulation Workshop · CoRL 2026<small class="release-note">10th Conference on Robot Learning (CoRL 2026), Austin TX, USA.</small></p>
-    <div class="hero-actions"><a class="button primary" href="assets/paper.pdf?v=1f8b5946a902e371" target="_blank" rel="noopener">Paper (PDF) ↗</a><a class="button" href="#sampling">Explore the idea <span>↓</span></a><a class="button" href="#opening"><span aria-hidden="true">▷</span> Watch the film</a></div>
+    </div>      <div class="byline"><b>NVIDIA</b><p class="affiliation">Under Review</p></div>
+    </div>
   </section>
 
 
 
   <section class="policy-comparisons wrap" id="opening" aria-label="Project video">
-    <figure class="explainer-film">
-      <video id="explainer-video" controls muted playsinline preload="none" width="1920" height="1080" poster="assets/fovi-dex-explainer.jpg?v=4c9a62915e8821fa" aria-label="FOVI-Dex: an animated research explainer" aria-describedby="explainer-caption">
-        <source src="assets/fovi-dex-explainer.mp4?v=715f3e4e7def1f9d" type="video/mp4">
-        <track kind="captions" src="assets/fovi-dex-explainer.vtt?v=d497b22bc85ccaa1" srclang="en" label="English">
-        <a href="assets/fovi-dex-explainer.mp4?v=715f3e4e7def1f9d">Download the explainer</a>.
+    <figure class="explainer-film awaiting-play">
+      <img class="film-intro" src="assets/night-hero.svg?v=a969b298c4ba7230" width="900" height="303" alt="Foveated rendering supports 6 times as many parallel environments and 4.4 times the training throughput of uniform high resolution. On 50 robot trials per model, foveated vision achieves 78% success, uniform active 26% and uniform high resolution 24%.">
+      <video id="explainer-video" controls muted playsinline preload="none" width="1920" height="1080" poster="assets/fovi-dex-explainer.jpg?v=d33a3911294c7a77" aria-label="FOVI-Dex: an animated research explainer" aria-describedby="explainer-caption">
+        <source src="assets/fovi-dex-explainer.mp4?v=1edf7f6099dfa21e" type="video/mp4">
+        <track kind="captions" src="assets/fovi-dex-explainer.vtt?v=7ae30481536d5d77" srclang="en" label="English">
+        <a href="assets/fovi-dex-explainer.mp4?v=1edf7f6099dfa21e">Download the explainer</a>.
       </video>
-      <button id="explainer-play" type="button">▷ Play the film</button>
-      <figcaption id="explainer-caption">The idea, the learning, and the real robot. <a href="assets/fovi-dex-explainer.mp4?v=715f3e4e7def1f9d" download>Download video ↗</a> <a href="assets/fovi-dex-explainer-transcript.html?v=d652f80b0e908646">Transcript ↗</a></figcaption>
+      <button id="explainer-play" type="button">▶ Play the film</button>
+      <nav class="chapters" aria-label="Film chapters">
+        <button type="button" data-seek="0"><span>0:00</span>Overview</button>
+        <button type="button" data-seek="10"><span>0:10</span>Camera</button>
+        <button type="button" data-seek="23"><span>0:23</span>Deployment</button>
+        <button type="button" data-seek="33"><span>0:33</span>Policy</button>
+        <button type="button" data-seek="42"><span>0:42</span>Scale</button>
+        <button type="button" data-seek="50"><span>0:50</span>Learning</button>
+        <button type="button" data-seek="60"><span>1:00</span>Transfer</button>
+        <button type="button" data-seek="68"><span>1:08</span>Demos</button>
+      </nav>
+      <figcaption id="explainer-caption"><a href="assets/hero.svg?v=7295832729d5ad87" target="_blank" rel="noopener">View Figure 1 ↗</a> <a href="assets/fovi-dex-explainer.mp4?v=1edf7f6099dfa21e" download>Download video ↗</a> <a href="assets/fovi-dex-explainer-transcript.html?v=8f9c6ba0c381cf10">Transcript ↗</a></figcaption>
       <p id="explainer-status" role="status" hidden></p>
     </figure>
   </section>
@@ -206,6 +235,13 @@
   <span id="overview" class="anchor-alias"></span>
   <div class="section-heading"><h2 id="sampling-title">Foveation enables efficient perceptive RL</h2></div>
   <p class="section-intro">Rendering and encoding dense images consume resources that could support more parallel learning. Foveation concentrates detail around gaze in a compact image while retaining peripheral context.</p>
+  <div class="view-switch" role="group" aria-label="Sampling views">
+    <button type="button" data-swap="sample-motion" aria-pressed="true">How it works</button>
+    <button type="button" data-swap="sample-live" aria-pressed="false">Try it yourself</button>
+    <button id="calibration" type="button" data-swap="lens-lab" aria-pressed="false">Camera calibration</button>
+  </div>
+  <video id="sample-motion" class="chapter" data-loop muted loop playsinline controls preload="none" src="assets/chapters/deployment.mp4?v=5fb849cbd839bd95" poster="assets/chapters/deployment.jpg?v=8ec168e153b8d613" aria-label="The wide-angle fisheye image spans about 155° horizontally and wraps onto the viewing sphere. Moving the grid changes the 128 × 128 observation while the camera stays fixed."></video>
+  <div id="sample-live" hidden>
   <div class="sampling-lab">
     <div class="lab-controls">
       <div class="segmented" role="group" aria-label="Active observation type"><button data-sampling="foveated" aria-pressed="true">Foveated active</button><button data-sampling="uniform" aria-pressed="false">Uniform active</button></div>
@@ -213,11 +249,72 @@
       <button class="button small-button" id="sampling-reset">Reset</button>
     </div>
     <div class="sampling-panels">
-      <figure class="camera-panel"><div class="panel-title"><span>Uniform fixed high-resolution</span><small>300 × 480</small></div><canvas id="sample-camera" width="480" height="300" tabindex="0" role="img" aria-label="Uniform fixed high-resolution image. Drag or use arrow keys to move the active view's fixation; Home resets."></canvas></figure>
-      <figure><div class="panel-title"><span id="active-view-label">Foveated active</span><small>128 × 128</small></div><canvas id="sample-native" width="128" height="128" role="img" aria-label="Compact active view sampled from the full source image"></canvas></figure>
+      <figure class="camera-panel"><div class="panel-title"><span>Wide-angle fisheye</span><small>Drag to move fixation</small></div><canvas id="sample-camera" width="480" height="300" tabindex="0" role="img" aria-label="Uniform fixed high-resolution image. Drag or use arrow keys to move the active view's fixation; Home resets."></canvas><figcaption>The curved grid marks where policy pixels sample the camera.</figcaption></figure>
+      <figure class="sphere-panel"><div class="panel-title"><span>Inside the viewing hemisphere</span><small>Drag to orbit · <button id="sphere-reset" type="button">Reset view</button></small></div><canvas id="sample-sphere" width="600" height="600" tabindex="0" role="img" aria-label="View into a concave hemisphere, with the fixed camera in front of its projected image. Drag or use arrow keys to orbit; Home resets the view."></canvas><figcaption>Gaze rotates the blue grid. The camera and teal boundary stay fixed.</figcaption></figure>
+      <figure class="native-panel"><div class="panel-title"><span id="active-view-label">Foveated active</span><small>128 × 128 · hover to inspect a pixel</small></div><div class="native-sampling-image"><canvas id="sample-native" width="128" height="128" tabindex="0" role="img" aria-label="Compact active view sampled from the full source image. Hover to inspect corresponding rays; arrow keys move the selected output pixel."></canvas><canvas id="sample-selection" width="512" height="512" aria-hidden="true"></canvas></div><figcaption>Black pixels lie outside the circular sampling field or camera bounds.</figcaption></figure>
+    </div>
+    <div class="sampling-geometry-controls">
+      <div class="sampling-key"><span class="grid-key">Sampling grid</span><span class="camera-key">Camera bounds</span><span class="masked-key">Outside camera</span><span class="selected-key">Selected pixel</span></div>
+      <label><input id="sampling-grid" type="checkbox" checked> Overlay grid on image</label>
+      <button class="button small-button" id="sampling-sweep" type="button">Play gaze sweep</button>
+    </div>
+    <div class="sampling-readout"><span id="sampling-stage">One grid, three views</span><span id="sampling-visible"></span><span id="sampling-selected"></span></div>
+  </div>
+  <p class="small muted sampling-note">The fixed fisheye spans about 155° horizontally and 97° vertically. The circular retinal view spans about 97° across. Grid lines show a subset of the calibrated rays. The active view samples the full-resolution simulation image.</p>
+</div><div id="lens-lab" hidden>
+  <div class="lens-heading">
+    <h3>Matching gaze from simulation to the real robot</h3>
+    <p>In simulation, the policy pans and tilts a virtual camera. On the robot, <code>fovi</code> samples the same 3D directions from a fixed wide-angle fisheye image. This closes the sim-to-real gap in viewing geometry.</p>
+  </div>
+  <div class="lens-equation">
+    <math aria-label="p sub t equals Pi of R sub t times d of c">
+      <msub><mi mathvariant="bold">p</mi><mi>t</mi></msub>
+      <mo>=</mo><mi mathvariant="normal">Π</mi><mo stretchy="false" lspace="0" rspace="0">(</mo><msub><mi>R</mi><mi>t</mi></msub>
+      <mi mathvariant="bold">d</mi><mo stretchy="false" lspace="0" rspace="0">(</mo><mi mathvariant="bold">c</mi><mo stretchy="false" lspace="0" rspace="0">)</mo><mo stretchy="false" lspace="0" rspace="0">)</mo>
+    </math>
+    <p>For each retinal location <b>c</b>, the simulator applies the gaze rotation <var>R</var><sub>t</sub> to the ray <b>d</b>(<b>c</b>). On the robot, the calibrated projection Π maps that rotated ray to fisheye pixel <b>p</b><sub>t</sub>.</p>
+  </div>
+  <div class="lens-tools">
+    <span>Drag the white circle toward an edge to see the grids diverge.</span>
+    <button type="button" id="lens-center">Center gaze</button>
+  </div>
+  <div class="lens-views">
+    <figure>
+      <figcaption>Fixed fisheye <span>≈155° horizontal FoV</span></figcaption>
+      <canvas id="lens-source" width="1920" height="1200" tabindex="0" role="img" aria-label="Wide-angle image with two overlaid sampling grids. Drag or use arrow keys to move gaze. Home centers gaze on the optical axis."></canvas>
+    </figure>
+    <figure>
+      <figcaption class="measured">Calibrated grid</figcaption>
+      <canvas id="lens-measured" width="128" height="128" role="img" aria-label="128 by 128 retinal image using the measured camera model"></canvas>
+    </figure>
+    <figure>
+      <figcaption class="approx" id="lens-title">Fixed grid</figcaption>
+      <canvas id="lens-fixed" width="128" height="128" role="img" aria-labelledby="lens-title"></canvas>
+    </figure>
+  </div>
+  <div class="lens-summary">
+    <div><output id="lens-error"></output><span>Max. offset in source pixels</span></div>
+    <p id="lens-caption">The grids coincide when looking straight ahead. As gaze moves, the <strong class="measured">calibrated grid</strong> bends and stretches to follow the rotated rays. The <strong class="approx">fixed grid</strong> slides to the same fixation but misses those directions in the periphery.</p>
+  </div>
+  <div class="lens-spec">
+    <button id="lens-more" type="button" aria-expanded="false" aria-controls="lens-values">Camera parameters</button>
+    <div id="lens-values" hidden>
+      <p>We calibrated the fixed Rizon–Sharpa camera with 33 views of a ChArUco board. The OpenCV fisheye model fit those views with an RMS reprojection error of 0.35 pixels. A separate calibration using 19 AprilTag poses located the camera in the robot’s coordinate frame.</p>
+      <dl></dl>
+      <p>The principal point is where the optical axis meets the image. In an ideal equidistant fisheye, distance from that point grows linearly with the angle of the ray. Four radial coefficients adjust this relationship to match the measured lens.</p>
+      <p>The camera spans about 155° horizontally and 97° vertically. The circular retinal field spans about 97° across. We rotate each viewing ray by the commanded pan and tilt, then project it through the measured lens model to locate its source pixel. Four nearby samples contribute to each output pixel. Samples outside the frame contribute black.</p>
+      <p>Both views use the same simulated image and 128 × 128 retina. The fixed grid keeps the sampling pattern from the optical axis and moves its center to the new fixation. The offset above is the largest distance between corresponding sample centers inside the image for both grids.</p>
     </div>
   </div>
-  <p class="small muted sampling-note">Drag on the left image to move gaze. The left raster matches the high-resolution model; the active view samples the full source image. This illustrates camera sampling on a static simulation scene. Training renders each observation directly.</p>
+</div>    <figure id="scalability" aria-labelledby="scale-title">
+      <h3 id="scale-title">Six times as many environments per GPU</h3>
+      <video id="scale-video" controls muted loop playsinline preload="none" width="1600" height="900"
+             poster="assets/fovidex-scale.jpg?v=1c3afda0acec6541" aria-labelledby="scale-title">
+        <source src="assets/fovidex-scale.mp4?v=c72bccb8baf413a4" type="video/mp4">
+        <track kind="captions" src="assets/fovidex-scale.vtt?v=4d0206e0eb34a777" srclang="en" label="English">
+        <a href="assets/fovidex-scale.mp4?v=c72bccb8baf413a4">Download the comparison</a>
+      </video>
+    </figure>
     <div class="budget-comparison" aria-label="Current high-resolution and foveated resource comparison">
       <div class="budget-row budget-head"><span>Same ≈45 GB budget</span><span>High resolution<small>300 × 480 · uniform fixed</small></span><span>Compact observation<small>128 × 128 · foveated active</small></span></div>
       <div class="budget-row"><span>Environments / GPU</span><strong>208</strong><strong>1 248<small>6.0× as many</small></strong></div>
@@ -276,7 +373,7 @@
       </div>
       <figure class="transfer-figure">
         <div class="highlight-legend"><span class="foveated">Foveated active</span><span class="active">Uniform active</span><span class="highres">Uniform fixed (high-res)</span></div>
-        <img src="assets/swaps_success.svg?v=e0989e758f177c7d" width="630" height="360" loading="lazy" alt="Trial success: foveated active 87.6% in full simulation, 90% in matched simulation, 78% on the robot; uniform active 53.75%, 52%, 26%; uniform fixed high-resolution 64.2%, 64%, 24%.">
+        <img src="assets/night-swaps_success.svg?v=748c91d8ad435daa" width="630" height="360" loading="lazy" alt="Trial success: foveated active 87.6% in full simulation, 90% in matched simulation, 78% on the robot; uniform active 53.75%, 52%, 26%; uniform fixed high-resolution 64.2%, 64%, 24%.">
         <figcaption>Foveated active vision leads in both domains. All models show a sim-to-real gap.</figcaption>
       </figure>
     </div>
@@ -355,8 +452,26 @@
   <section class="section tinted" id="foveation-strength" aria-labelledby="foveation-strength-title"><div class="wrap">
     <div class="section-heading"><h2 id="foveation-strength-title">Balance detail with context</h2></div>
     <div class="sweep-highlight">
-      <div class="sweep-copy"><p>We vary how strongly the image concentrates detail around gaze while keeping the compact image size, encoder, and training allocation fixed.</p><p>Intermediate foveation outperforms both the strongest concentration and nearly uniform sampling. The main model sits in this effective region; overlapping seed ranges do not establish a precise optimum.</p><p class="sweep-direction"><span>Stronger foveation</span><span aria-hidden="true">→</span><span>Nearly uniform</span></p></div>
-      <figure class="sweep-figure"><img src="assets/foveation_sweep_best.svg?v=1ca7a141c3b6899d" width="630" height="440" loading="lazy" alt="Intermediate foveation reaches about 60% best ISR; the main-paper setting reaches about 62%. The strongest and near-uniform settings reach about 52–53%. Individual seeds and their full ranges are shown."><figcaption>Connected diamonds: three-seed means, including the main model. Bars: full seed ranges. Small points: individual seeds.</figcaption></figure>
+      <div class="sweep-copy">
+        <div class="sweep-film">
+          <video id="dial-film" class="chapter" data-loop muted loop playsinline controls preload="none" src="assets/chapters/dial.mp4?v=80b8e10234ca2ede" poster="assets/chapters/dial.jpg?v=176970f8dbb25a97" aria-label="At fixed gaze, the same 128 by 128 grid goes from strong foveation through intermediate to nearly uniform sampling, then returns to the best observed mean."></video>
+          <button type="button" class="motion" aria-controls="dial-film" aria-label="Play foveation sweep" hidden></button>
+          <input type="range" min="0" step="0.0333333333" value="0" aria-label="Seek through the foveation sweep" hidden>
+        </div>
+        <p>With the same 128 × 128 grid, the intermediate setting gave the highest mean best ISR (61.8%). Overlapping seed ranges leave the precise optimum uncertain.</p>
+      </div>
+      <figure class="sweep-figure">
+        <div class="sweep-plot">
+          <img src="assets/night-foveation_sweep_best.svg?v=28cf6bbeca7b1f70" width="630" height="380" loading="lazy" alt="The main model at 3.483° reaches 61.8% mean best ISR, compared with 52.7% for the strongest foveation and 51.9% for nearly uniform sampling.">
+          <svg class="sweep-cursor" aria-hidden="true" viewBox="0 0 453.6 273.6" data-stops='[{"end": 40, "group": 0, "start": 0, "x": 58.650495, "y": 152.732149}, {"end": 130, "group": 3, "start": 85, "x": 228.715786, "y": 75.884958}, {"end": 215, "group": 7, "start": 175, "x": 428.267154, "y": 159.359239}, {"end": 338, "group": 3, "start": 260, "x": 228.715786, "y": 75.884958}]' data-travel="45">
+            <g>
+              <line y2="217.99988900000002" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 2"/>
+              <circle r="11" fill="none" stroke="currentColor" stroke-width="2"/>
+            </g>
+          </svg>
+        </div>
+        <figcaption>Diamonds show three-seed means. Bars span the full range of the individual seeds shown as small points.</figcaption>
+      </figure>
     </div>
     <p class="highlight-method">Five-object training on four GPUs, compared over the same 72 hours. Each seed contributes its best recorded success-region occupancy (ISR) at the final curriculum level. ISR measures time in the success region, not episode success.</p>
 
@@ -364,48 +479,126 @@
 <section class="section wrap" id="methods" aria-labelledby="methods-title">
   <span id="rendering" class="anchor-alias"></span><span id="policy" class="anchor-alias"></span>
   <div class="section-heading"><h2 id="methods-title">Rendering and policy architecture</h2></div>
+  <div class="view-switch" role="group" aria-label="Policy views">
+    <button type="button" data-swap="policy-motion" aria-pressed="true">Policy in motion</button>
+    <button type="button" data-swap="policy-figure" aria-pressed="false">Full architecture</button>
+  </div>
+  <video id="policy-motion" class="chapter" data-loop muted loop playsinline controls preload="none" src="assets/chapters/policy.mp4?v=688d6889a9cbf0e0" poster="assets/chapters/policy.jpg?v=179175696ed38dc2" aria-label="The policy combines 64 visual tokens and the instruction with touch and robot state to steer gaze and control the arm and hand."></video>
+  <figure id="policy-figure" class="architecture-figure" hidden><button id="architecture-zoom" aria-label="Enlarge the policy architecture figure"><img src="assets/night-architecture.svg?v=400485eeb92e305c" loading="lazy" alt="Frozen visual and language encoders feed a cross-attending transformer. A recurrent policy combines these features with touch and robot state to produce gaze and arm–hand actions."></button><figcaption>Figure 2 · Foveated sensing, vision–language fusion and visuotactile control. Ice cubes mark frozen modules and flames mark trainable modules. Click to enlarge.</figcaption></figure>
   <div class="methods-summary">
-    <div><h3>Render where the robot looks</h3><p>We use <code>OmniLensDistortionLutAPI</code> to attach forward and inverse lookup textures to the RTX camera. RTX traces rays directly into a compact foveated image. Gaze moves the high-detail center while retaining the wider scene. On the robot, software samples the same view from a fixed fisheye camera.</p></div>
-    <div><h3>Learn from vision, language, and touch</h3><p>A frozen, foveation-adapted visual encoder feeds a recurrent policy alongside the instruction, tactile feedback, and robot state. Reinforcement learning trains the motor policy, with supervised gaze learning and a privileged critic used only during training.</p></div>
+    <div><h3>Render where the robot looks</h3><p>We use <code>OmniLensDistortionLutAPI</code> to attach forward and inverse lookup textures to the RTX camera. RTX traces rays directly into a compact foveated image. Gaze moves the high-detail center while retaining the wider scene. At deployment, <code>fovi</code> uses the <a href="#calibration">camera calibration</a> to sample those same 3D directions from a fixed, high-resolution fisheye image.</p></div>
+    <div><h3>Learn from vision, language, and touch</h3><p>Cross-attention links 64 visual tokens to the instruction. A recurrent policy combines these features with touch and robot state to choose the next gaze direction and move the arm and hand.</p></div>
   </div>
-    <figure class="architecture-figure"><button id="architecture-zoom" aria-label="Enlarge the policy architecture figure"><img src="assets/architecture.svg?v=cf01a6026eaa7f0c" loading="lazy" alt="Paper architecture: direct foveated sensing and frozen visual features feed vision-language cross-attention, then a shared LSTM with tactile and proprioceptive inputs. Separate training-only critic and gaze teacher provide supervision."></button><figcaption>Figure 1 · The paper’s complete architecture. Click to enlarge. Dashed orange paths are training-only supervision.</figcaption></figure>
-  <div class="rendering-demo"><h3>Explore the rendering geometry</h3>
-    <div class="rtx-lab" aria-label="Interactive LUT camera illustration">
-      <div class="rtx-toolbar">
-        <div class="rtx-lab-title"><span class="rtx-live-dot"></span><div><strong>Follow one pixel through the camera</strong><span>Click either square image. Drag the scene to rotate the observation camera.</span></div></div>
-        <button id="rtx-reset" class="rtx-button">Reset ↺</button>
-      </div>
-      <div class="rtx-controls">
-        <div class="segmented" role="group" aria-label="LUT sampling geometry"><button data-rtx-mode="foveated" aria-pressed="true">Paper foveation</button><button data-rtx-mode="uniform" aria-pressed="false">Uniform</button></div>
-        <label class="rtx-gaze" for="rtx-gaze">Rotate gaze <output id="rtx-gaze-value">0°</output><input id="rtx-gaze" type="range" min="-32" max="32" step="0.5" value="0"></label>
-        <label class="rtx-gaze" for="rtx-pitch">Camera tilt <output id="rtx-pitch-value">0°</output><input id="rtx-pitch" type="range" min="-20" max="20" step="0.5" value="0"></label>
-        <label class="rtx-mask"><input id="rtx-mask" type="checkbox" checked> Apply camera bounds mask</label>
-      </div>
-      <div class="rtx-panels">
-        <figure class="rtx-texture-panel"><div class="rtx-panel-heading"><span>01 / Forward LUT</span><small>128 × 128 · RGB directions</small></div><canvas id="rtx-forward" width="384" height="384" tabindex="0" role="img" aria-label="Color-coded forward direction lookup texture. Click or use arrow keys to select a pixel; Home resets."></canvas><figcaption><span class="rtx-color-key"><i></i> Color encodes direction, not scene color.</span><span>Texture coordinates → camera-space ray</span></figcaption></figure>
-        <figure class="rtx-scene-panel"><div class="rtx-panel-heading"><span>02 / Ray → scene</span><small>Rotate observation camera · drag or arrows</small></div><canvas id="rtx-scene" tabindex="0" role="img" aria-label="WebGL scene with rotatable observation camera and nonuniform ray bundle. The gold ray corresponds to the selected pixel."></canvas><figcaption><span><i class="rtx-ray-key"></i> Selected ray <i class="rtx-bundle-key"></i> Sparse subset of the ray bundle</span><span id="rtx-lut-status" role="status">Both LUTs stay fixed when gaze rotates.</span></figcaption></figure>
-        <figure class="rtx-texture-panel"><div class="rtx-panel-heading"><span>03 / Foveated output</span><small>128 × 128 · WebGL rendering</small></div><canvas id="rtx-output" width="384" height="384" tabindex="0" role="img" aria-label="WebGL-rendered foveated image of the captured five-object scene and robot. Click or use arrow keys to select a pixel; Home resets."></canvas><figcaption><span id="rtx-output-note">Circular + calibrated-camera masks</span><span>Same ray samples, fixed transpose / flip</span></figcaption></figure>
-      </div>
-      <div class="rtx-readout" aria-live="polite"><div><span>Output pixel · column, row</span><strong id="rtx-pixel">—</strong></div><div><span>Forward lookup · u, v</span><strong id="rtx-uv">—</strong></div><div><span>Camera ray · x, y, z</span><strong id="rtx-direction">—</strong></div><div><span>Selected sample</span><strong id="rtx-hit">—</strong></div></div>
-    </div>
-
-
+</section>
+<section class="section wrap" id="code" aria-labelledby="code-title">
+  <div class="section-heading"><h2 id="code-title">Code and demos</h2></div>
+  <div class="code-projects">
+    <article>
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="17"/><circle cx="20" cy="20" r="10"/><circle cx="20" cy="20" r="5"/>
+        <path d="M20 3v34M3 20h34M8 8l24 24M8 32 32 8"/>
+      </svg>
+      <h3><a href="https://github.com/nblauch/fovi"><code>fovi</code> ↗</a></h3>
+      <p>Build a retina in PyTorch. We extended <code>fovi</code> to sample rays on a sphere and project them into calibrated fisheye images.</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M3 12h8l3-5h12l3 5h8v21H3z"/><circle cx="20" cy="22" r="8"/><circle cx="20" cy="22" r="4"/><path d="M31 16h2"/>
+      </svg>
+      <h3><a href="https://isaac-sim.github.io/IsaacLab/main/source/experimental-features/foveated_camera.html">Isaac Lab Foveated Camera ↗</a></h3>
+      <p>Render a gaze-centered view directly in simulation. <a href="https://github.com/isaac-sim/IsaacLab">Isaac Lab</a> 3.1 includes <code>FoveatedCamera</code> for monocular and stereo vision.</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M3 36h23M7 36l3-10h9l3 10M10 26 6 11M19 26l-5-14M14 6l15 7M14 13l12 6M29 20v4m-5 6 5-6 6 6M24 30v4m11-4v4"/>
+        <circle cx="10" cy="9" r="4.5"/><circle cx="29" cy="16.5" r="3.5"/>
+      </svg>
+      <h3><a href="https://github.com/NVlabs/Dex">Dex ↗</a></h3>
+      <p>Our Rizon–Sharpa and Galbot policies use Dex for training and deployment, <a href="https://github.com/NVlabs/DexRL">DexRL</a> for policy learning and <a href="https://github.com/NVlabs/Fabrics">Fabrics</a> for motion control.</p>
+    </article>
   </div>
-    <div class="rtx-inverse">
-      <figure><div class="rtx-panel-heading"><span>The second LUT</span><small>512 × 512 · RG image coordinates</small></div><canvas id="rtx-inverse" width="512" height="512" role="img" aria-label="Inverse lookup texture over octahedrally encoded directions. Red and green encode output texture u and v. The selected direction is marked in gold."></canvas><figcaption>Each position represents a direction.<br>Its stored color represents an image location.</figcaption></figure>
-      <div class="rtx-inverse-copy"><h3>Reverse lookup: direction to pixel</h3><p>Tracing starts with a pixel and asks where it looks. Operations such as motion-vector computation ask the reverse: <strong>where does this direction land in the image?</strong></p><p>We analytically invert the angular mapping and CMF warp, then sample that inverse into a second texture. Its square domain is an <em>octahedral encoding</em> of directions over the whole sphere. Its two stored values are the corresponding forward-texture coordinates.</p><div class="rtx-inverse-readout"><span>Selected ray → direction address <strong id="rtx-oct">—</strong></span><span>Inverse LUT → recovered u, v <strong id="rtx-recovered">—</strong></span></div><p class="rtx-try"><span>Try it</span> Move gaze: the rendered scene changes, but both lookup textures and this camera-space correspondence remain fixed. Switch to uniform sampling: both maps change together.</p></div>
+  <p class="release-note"><strong>Coming soon</strong> The Dex workflows, the SO-101 example in <code>isaaclab_demos</code>, and their shared vision checkpoint.</p>
+  <article class="stereo-demo">
+      <div class="demo-player">
+    <video controls muted playsinline loop preload="none" width="1600" height="900"
+         aria-labelledby="stereo-title" aria-describedby="stereo-title-description"
+         poster="assets/demos/humanoid-vision.jpg?v=438ee057fb95404e" src="assets/demos/humanoid-vision.mp4?v=66f613203bf04759">
+      <a href="assets/demos/humanoid-vision.mp4?v=66f613203bf04759">Download the recording</a>
+    </video>
+    <button type="button" hidden aria-labelledby="stereo-title-play stereo-title" id="stereo-title-play">
+      <svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M1 1l10 6L1 13z" fill="currentColor"/></svg> Play
+    </button>
+  </div>
+
+    <div>
+      <h3 id="stereo-title">Stereo gaze on Galbot G1</h3>
+      <p id="stereo-title-description">In this scripted Isaac Lab demo, both eyes shift to a new object before the neck turns. Watch the two retinal views as the head catches up and the eyes keep the object centered.</p>
+      <div class="demo-terminal">
+        <div><a href="https://isaac-sim.github.io/IsaacLab/main/source/experimental-features/foveated_camera.html">Run in Isaac Lab ↗</a><button type="button" id="copy-stereo" hidden>Copy command</button></div>
+        <code id="stereo-command">uv run --extra fovi --extra ovrtx isaaclab example foveated-camera --stereo renderer=ovrtx --viz newton</code>
+        <span role="status" id="copy-status"></span>
+      </div>
     </div>
-  <p class="small muted">Interactive WebGL illustration of the captured five-object scene, Rizon arm and Sharpa hand. Joint positions and camera calibration match the film’s RTX capture; this browser view uses lit meshes and a cube-camera ray lookup, following the Alpha/NIST viewer. It omits the lab background; the film shows native RTX output.</p>
+  </article>
+  <div class="policy-demos">
+    <article>
+      <h3 id="clutter-title">Galbot G1 picks from clutter</h3>
+      <p id="clutter-title-description">Galbot uses its left arm to pick up the object named in each instruction. The cyan lines show where the learned policy directs each eye as the hand reaches into the clutter.</p>
+        <div class="demo-player">
+    <video controls muted playsinline loop preload="none" width="1440" height="924"
+         aria-labelledby="clutter-title" aria-describedby="clutter-title-description"
+         poster="assets/demos/galbot-clutter.jpg?v=877889746cadd593" src="assets/demos/galbot-clutter.mp4?v=237f2969172d4424">
+      <a href="assets/demos/galbot-clutter.mp4?v=237f2969172d4424">Download the recording</a>
+    </video>
+    <button type="button" hidden aria-labelledby="clutter-title-play clutter-title" id="clutter-title-play">
+      <svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M1 1l10 6L1 13z" fill="currentColor"/></svg> Play
+    </button>
+  </div>
+
+    </article>
+    <article>
+      <h3 id="vial-title">Active gaze on SO-101</h3>
+      <p id="vial-title-description">In this single-camera community example, a simulated SO-101 reads the vial’s number, grasps it, then shifts its gaze to the matching slot.</p>
+        <div class="demo-player">
+    <video controls muted playsinline loop preload="none" width="1280" height="774"
+         aria-labelledby="vial-title" aria-describedby="vial-title-description"
+         poster="assets/chapters/so101-vial.jpg?v=9650c6145d2eb31d" src="assets/chapters/so101-vial.mp4?v=318c10beeb970c99">
+      <a href="assets/chapters/so101-vial.mp4?v=318c10beeb970c99">Download the recording</a>
+    </video>
+    <button type="button" hidden aria-labelledby="vial-title-play vial-title" id="vial-title-play">
+      <svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M1 1l10 6L1 13z" fill="currentColor"/></svg> Play
+    </button>
+  </div>
+
+    </article>
+  </div>
 </section>
   <section class="section wrap paper-ending" id="resources" aria-labelledby="paper-ending-title">
     <h2 id="paper-ending-title"><span class="project-wordmark">FOVI<span>-Dex</span></span><span class="ending-paper-title">Foveation enables efficient perceptive learning of dexterous manipulation in simulation</span></h2>
 <div class="authors" aria-label="Authors">
       <a href="mailto:nblauch@nvidia.com">Nicholas M. Blauch<sup>†</sup></a><span>Nicolas Moenne-Loccoz</span><span>Jayjun Lee</span><span>Patrick Yin</span><span>Asif Rana</span><span>Mohak Bhardwaj</span><span>Jessica Yin</span><span>Sam Mady</span><span>Marilyn Reeb</span><span>Karl Van Wyk</span><span>Nathan Ratliff</span><span>Jae-Hyun Jung</span><span>Ruth Rosenholtz</span><span>Ankur Handa</span><span>Gavriel State</span>
     </div>    <p>NVIDIA</p>
-    <a class="button primary" href="assets/paper.pdf?v=1f8b5946a902e371" target="_blank" rel="noopener">Read the paper ↗</a>
+    <a class="button primary" href="assets/fovidex_dec26.pdf?v=0f1a5282d7189000" target="_blank" rel="noopener">Read the paper ↗</a>
+    <section id="citation" aria-labelledby="citation-title">
+      <div class="citation-header">
+        <h3 id="citation-title">Citation</h3>
+        <button type="button" id="copy-citation" hidden>Copy BibTeX</button>
+      </div>
+      <pre><code id="bibtex">@misc{blauch2026fovidex,
+  <span>title  = {{FOVI-Dex}: Foveation enables efficient perceptive learning
+            of dexterous manipulation in simulation},</span>
+  <span>author = {Blauch, Nicholas M. and Moenne-Loccoz, Nicolas and Lee, Jayjun and
+            Yin, Patrick and Rana, Asif and Bhardwaj, Mohak and Yin, Jessica and
+            Mady, Sam and Reeb, Marilyn and Van Wyk, Karl and Ratliff, Nathan and
+            Jung, Jae-Hyun and Rosenholtz, Ruth and Handa, Ankur and State, Gavriel},</span>
+  year   = {2026},
+  url    = {https://fovi-dex.github.io/}
+}</code></pre>
+      <span role="status" id="citation-status"></span>
+    </section>
   </section>
 </main>
-<dialog id="figure-dialog" aria-label="Enlarged architecture figure"><button id="figure-close" class="close-button" aria-label="Close enlarged figure">✕</button><img loading="lazy" src="assets/architecture.svg?v=cf01a6026eaa7f0c" alt="Full policy architecture from Figure 1"></dialog>
-<noscript><p class="noscript"><a href="assets/paper.pdf?v=1f8b5946a902e371">Read the paper (PDF)</a>. Interactive viewers and video playback require JavaScript.</p></noscript>
+<dialog id="figure-dialog" aria-label="Enlarged architecture figure"><button id="figure-close" class="close-button" aria-label="Close enlarged figure">✕</button><img loading="lazy" src="assets/night-architecture.svg?v=400485eeb92e305c" alt="Full policy architecture from Figure 2"></dialog>
+<noscript><p class="noscript"><a href="assets/fovidex_dec26.pdf?v=0f1a5282d7189000">Read the paper (PDF)</a>. Interactive viewers and video playback require JavaScript.</p></noscript>
 </div>
 </body></html>

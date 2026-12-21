@@ -6,7 +6,7 @@ window.FoviCameraGeometry = (() => {
   const paperFraction=.036021;
   const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
   const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
-  const lensRadius=t=>{const q=t*t,[a,b,c,d]=camera.k;return t*(1+q*(a+q*(b+q*(c+q*d))));};
+  const lensRadius=(t,k=camera.k)=>{const q=t*t,[a,b,c,d]=k;return t*(1+q*(a+q*(b+q*(c+q*d))));};
   function unproject(x,y){
     const dx=(x-camera.cx)/camera.fx,dy=(y-camera.cy)/camera.fy,r=Math.hypot(dx,dy);
     let lo=0,hi=camera.limit;
@@ -14,10 +14,10 @@ window.FoviCameraGeometry = (() => {
     const t=(lo+hi)/2,s=r>1e-14?Math.sin(t)/r:1;
     return [dx*s,dy*s,Math.cos(t)];
   }
-  function project(ray){
-    const lateral=Math.hypot(ray[0],ray[1]),t=Math.atan2(lateral,ray[2]),s=lateral>1e-14?lensRadius(t)/lateral:1;
-    const x=camera.fx*ray[0]*s+camera.cx,y=camera.fy*ray[1]*s+camera.cy;
-    return {x,y,valid:t<=camera.limit&&x>=-.5&&x<camera.width-.5&&y>=-.5&&y<camera.height-.5};
+  function project(ray,lens=camera){
+    const lateral=Math.hypot(ray[0],ray[1]),t=Math.atan2(lateral,ray[2]),s=lateral>1e-14?lensRadius(t,lens.k)/lateral:1;
+    const x=lens.fx*ray[0]*s+lens.cx,y=lens.fy*ray[1]*s+lens.cy;
+    return {x,y,valid:t<=lens.limit&&x>=-.5&&x<lens.width-.5&&y>=-.5&&y<lens.height-.5};
   }
   function rotation(gaze){
     const p=Math.atan2(gaze[0],gaze[2]),t=Math.atan2(-gaze[1],Math.hypot(gaze[0],gaze[2]));

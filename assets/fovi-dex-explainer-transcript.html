@@ -2,14 +2,23 @@
 <title>FOVI-Dex · Film transcript</title>
 <style>body{max-width:800px;margin:60px auto;padding:0 24px;background:#fff;color:#192234;font:18px/1.7 Arial,sans-serif}h1{letter-spacing:-.04em}h1 span,a{color:#2458d3}time{display:inline-block;width:64px;color:#626e80;font-size:15px}footer{margin-top:48px;font-size:15px;color:#626e80}</style>
 <a href="../index.html#opening">← Project website</a><h1>FOVI<span>-Dex</span> · Film transcript</h1>
-<p>89 seconds. All explanations appear as on-screen text and animation. Audio is an original instrumental soundtrack.</p>
-<p><time>00:00</time> Foveated perception for dexterous manipulation. Watch the robot&#x27;s actual compact foveated observation as it grasps the requested object.</p>
-<p><time>00:07</time> Learning robot control directly from perception is challenging. Simulation can massively scale learning experience, but high-resolution perception remains costly. Four GPUs struggle; eight improve learning, yet zero-shot transfer reaches only 24 percent success in 50 robot trials. Training curves show time in the success region, not episode success.</p>
-<p><time>00:17</time> But not every pixel needs equal attention. Foveation provides detail and context at minimal computational cost. The sampling grid and compact image transform together from uniform to foveated, with the same 128 by 128 output size.</p>
-<p><time>00:28</time> Render the foveated view directly. Each output pixel launches a ray into a standard five-object clutter scene from the calibrated camera. Rays reveal the matched native RTX observation. Rotating the observation camera changes both the ray bundle and the RTX image.</p>
-<p><time>00:44</time> Efficient perception enables faster and more diverse training. A compact observation enables six times as many parallel environments and 8.9 times fewer visual tokens. Full training runs achieve 4.4 times the throughput.</p>
-<p><time>00:52</time> More GPUs. Consistently higher throughput. Measured full-run training throughput scales nearly linearly from four to eight L40S GPUs. Foveation maintains approximately 4.4 times the throughput of uniform high resolution at both budgets. Points are means of three seeds, with fixed environments per GPU.</p>
-<p><time>00:58</time> Better training from the same or less compute. Return to the four- and eight-GPU high-resolution curves, then add foveated learning at both budgets. Foveation also outperforms the matched low-resolution active baseline. Curves show three-seed mean success-region occupancy over training time.</p>
-<p><time>01:10</time> Zero-shot sim-to-real transfer. Foveated vision achieves 78 percent success over 50 robot trials, versus 26 percent for uniform active and 24 percent for uniform high resolution. Simulation success is 87.6 percent over 2,000 trials.</p>
-<p><time>01:23</time> FOVI-Dex. Foveation enables efficient perceptive learning of dexterous manipulation in simulation. Dex Manipulation Workshop, 10th Conference on Robot Learning (CoRL 2026), Austin TX, USA.</p>
-<footer>Robot footage is actual policy execution at native speed. Animated camera and ray diagrams illustrate the method. Fresh illustrative deployments are separate from scored benchmark results. Dex Manipulation Workshop, 10th Conference on Robot Learning (CoRL 2026), Austin TX, USA.</footer></html>
+<p>90 seconds. All explanations appear as on-screen text and animation.</p>
+<p><time>00:00</time> FOVI-Dex. Learning dexterous manipulation with foveated vision.</p>
+<p><time>00:04</time> The robot learned to grasp in simulation without human demonstrations. Watch its view on the right.</p>
+<p><time>00:10</time> Isaac Lab’s Foveated Camera renders detail where the policy looks. In training, this view takes 16,384 rays per frame instead of 144,000.</p>
+<p><time>00:19</time> Turn up foveation for sharper detail with the same 128 × 128 grid.</p>
+<p><time>00:23</time> The wide-angle fisheye spans about 155° horizontally. At deployment, fovi samples from the foveated grid to form the policy input. Moving the grid shifts gaze while the camera stays still.</p>
+<p><time>00:33</time> Cross-attention combines 64 visual tokens with the instruction. The LSTM also uses touch and robot state. The policy steers gaze and controls the arm and hand.</p>
+<p><time>00:42</time> 208 vs. 1,248 environments per GPU. Foveation fits 6× as many, with 4.4× the training FPS and 8.9× fewer vision tokens.</p>
+<p><time>00:50</time> These curves show mean time at goal over 72 hours of training. Foveation learns faster at both GPU budgets and also beats uniform sampling at 128 × 128.</p>
+<p><time>01:00</time> The real robot gets no extra training. Successes in 50 trials were 39 for foveated, 13 for uniform active and 12 for high-res.</p>
+<p><time>01:08</time> Humanoid vision. Galbot G1 coordinates its eyes and neck for binocular 3D gaze control.</p>
+<p><time>01:14</time> A learned stereo policy picks up the cow with the left arm.</p>
+<p><time>01:18</time> In this community example, the SO-101 reads a vial number and finds the matching slot.</p>
+<p><time>01:25</time> Dex workflows and the SO-101 example in isaaclab_demos are coming soon.</p>
+<h2>Code and demos</h2>
+<p><a href="https://github.com/nblauch/fovi">fovi</a> provides retinal sampling, perceptual manifolds and foveated vision encoders.
+Isaac Lab 3.1+ uses this geometry in its <a href="https://isaac-sim.github.io/IsaacLab/main/source/experimental-features/foveated_camera.html">FoveatedCamera</a> and runs many environments in parallel.</p>
+<p>The Rizon–Sharpa and Galbot workflows use <a href="https://github.com/NVlabs/Dex">Dex</a> for graph-based task definitions and zero-code deployment. They share a <code>fovi</code> vision encoder with the SO-101 vial placement example.
+See the <a href="../index.html#code">code and demos</a>.</p>
+<footer>The zoom shows recorded trajectories arranged together for playback. Training FPS is the three-seed mean on eight L40S GPUs. The matched comparison uses the first 50 simulation trials and 50 real trials per model. The foveated policy succeeded in 45 of those 50 simulation trials (90%) and 1,752 of all 2,000 simulation trials (87.6%). The clips illustrate behavior. The Galbot and SO-101 examples are separate from the Rizon benchmark.</footer></html>

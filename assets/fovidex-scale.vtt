@@ -1,0 +1,9 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.500
+[Music] The camera pulls back from two robots
+to show simulated trials side by side.
+
+00:00:04.500 --> 00:00:08.000
+6× as many environments, 4.4× the training FPS,
+and 8.9× fewer vision tokens per frame.

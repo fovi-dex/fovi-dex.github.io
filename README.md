@@ -1,16 +1,19 @@
 # FOVI-Dex
 
 Static website for Foveated perception for dexterous manipulation.
-Dex Manipulation Workshop, CoRL 2026, Austin TX, USA.
+Under Review
 
 ## Files
 
 - `index.html`: complete website, figures, and trial selection.
-- Root JavaScript/CSS: interactive charts, calibrated sampling, WebGL rendering, playback, layout, and loading/version checks.
-- `assets/paper.pdf`: unchanged camera-ready paper.
+- Root JavaScript/CSS: interactive charts, calibrated sampling, film chapters, playback, layout, and loading/version checks.
+- `assets/fovidex_dec26.pdf`: manuscript, also served at `assets/paper.pdf` for existing links.
 - `assets/fovi-dex-explainer.*` and transcript: film, poster, captions, and transcript.
+- `assets/fovidex-scale.*`: shared-stage simulation replay and captions.
 - `assets/videos/`: only the foveated trial clips and their posters shown on the page.
-- Other `assets/`: displayed figures/images, plotting observations, rendering meshes, and fonts with their dependency licenses.
+- `assets/demos/`: Galbot G1 stereo gaze and grasping.
+- `assets/chapters/`: short film sequences and the SO-101 recording.
+- Other `assets/`: displayed figures/images, plotting observations, and fonts with their dependency licenses.
 - `site-version.json`: browser asset hashes and release identity.
 - `release-files.json`: complete file inventory with checksums.
 - `.nojekyll`: serve these static files without Jekyll.
