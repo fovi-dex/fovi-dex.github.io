@@ -44,12 +44,12 @@
     "sha256": "688d6889a9cbf0e028de396c132eb45b744a6f09d50ed8731fdb771e9a230237"
   },
   "assets/chapters/rendering.jpg": {
-    "bytes": 81798,
-    "sha256": "82cc68a4929dec768c79a2896c6d106c37c04796d60420ce43e6db77b128cda0"
+    "bytes": 74588,
+    "sha256": "6ae79f904829d2d6f4eb22ee145e9bea2ab1303b3d38c9770f4de894e5c32311"
   },
   "assets/chapters/rendering.mp4": {
-    "bytes": 1051756,
-    "sha256": "6fd5d5908ea9c786bc61d6571dffd60296ca42730d86361572469b2ae1fc7e37"
+    "bytes": 1128050,
+    "sha256": "4964e5d61d0f0f6ff964b24efd25dd3ad487d4792cb6d431c3250a4b7b92b61e"
   },
   "assets/chapters/so101-vial.jpg": {
     "bytes": 46738,
@@ -369,7 +369,7 @@
   },
   "index.html": {
     "bytes": 68229,
-    "sha256": "a8c7d33e35a53379c26cacfed68eda525bbd2683ff77fad934fe3d15fd7954c5"
+    "sha256": "4e1c7fb679fc52f8c724e38f898316c55697faffe0e7537f468da25eab09f50a"
   },
   "learning-chart.js": {
     "bytes": 9686,
@@ -417,7 +417,7 @@
   },
   "site-version.json": {
     "bytes": 5535,
-    "sha256": "70a2947b34ab9dea3d06fd49a49d56910c30a65432547b7be338014e01fae7cb"
+    "sha256": "c9386bec59b20761c03bf1bb2fc79fa5456ab253660d365f827858ce0c1f403f"
   },
   "site.css": {
     "bytes": 26114,
