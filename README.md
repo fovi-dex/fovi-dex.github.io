@@ -1,13 +1,13 @@
 # FOVI-Dex
 
 Static website for Foveated perception for dexterous manipulation.
-Under Review
+[arXiv preprint](https://arxiv.org/abs/2612.35975)
 
 ## Files
 
 - `index.html`: complete website, figures, and trial selection.
 - Root JavaScript/CSS: interactive charts, calibrated sampling, film chapters, playback, layout, and loading/version checks.
-- `assets/fovidex_dec26.pdf`: manuscript, also served at `assets/paper.pdf` for existing links.
+- Older paper links redirect to arXiv.
 - `assets/fovi-dex-explainer.*` and transcript: film, poster, captions, and transcript.
 - `assets/fovidex-scale.*`: shared-stage simulation replay and captions.
 - `assets/videos/`: only the foveated trial clips and their posters shown on the page.

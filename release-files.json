@@ -8,8 +8,8 @@
     "sha256": "08cb230a1225f3a691fd3133b7aa52b5af636f3243980228153fbb47f1a76ec5"
   },
   "README.md": {
-    "bytes": 1932,
-    "sha256": "f25841b8894fc23a27ad07200477c00eda47d695a9978b3821b3f4c0c650d37e"
+    "bytes": 1913,
+    "sha256": "953e6cfde15c871c5f5159c1ad6a89b87de7388f5899dd5f33b13a9c34aed66f"
   },
   "assets/chapters/deployment.jpg": {
     "bytes": 152876,
@@ -119,9 +119,9 @@
     "bytes": 245,
     "sha256": "4d0206e0eb34a777024d4764680c7dd30f5ba97fded96a0aebf0b05c80cd1541"
   },
-  "assets/fovidex_dec26.pdf": {
-    "bytes": 9554296,
-    "sha256": "0f1a5282d71890001fe1fe420d14641ac0db5e3b778f661ffe3d786f5bfde035"
+  "assets/fovidex_dec26.pdf/index.html": {
+    "bytes": 344,
+    "sha256": "13a11e43183f41e30dd73e59f628b1d7c6c081fb15796adcaed8a8cce17ea832"
   },
   "assets/grasp-scene.png": {
     "bytes": 2682170,
@@ -159,9 +159,9 @@
     "bytes": 216121,
     "sha256": "0921557bbcb092a93461beaca3db4b34f69c4194070f4d52ad20ab6b64ae9c80"
   },
-  "assets/paper.pdf": {
-    "bytes": 9554296,
-    "sha256": "0f1a5282d71890001fe1fe420d14641ac0db5e3b778f661ffe3d786f5bfde035"
+  "assets/paper.pdf/index.html": {
+    "bytes": 344,
+    "sha256": "13a11e43183f41e30dd73e59f628b1d7c6c081fb15796adcaed8a8cce17ea832"
   },
   "assets/training-results.js": {
     "bytes": 236980,
@@ -368,8 +368,8 @@
     "sha256": "09eec78e893a341d5cccb36bd279dcf95a958e99197b950e443775186f167594"
   },
   "index.html": {
-    "bytes": 68229,
-    "sha256": "4e1c7fb679fc52f8c724e38f898316c55697faffe0e7537f468da25eab09f50a"
+    "bytes": 68306,
+    "sha256": "6b4032d3e7814195483db48404457c23f99e6f90010642ea3f401046bae118ab"
   },
   "learning-chart.js": {
     "bytes": 9686,
@@ -416,8 +416,8 @@
     "sha256": "97a2cbc83bf9c5900b42eb68adf6e4feba58110e9213b7795adec6593c026201"
   },
   "site-version.json": {
-    "bytes": 5535,
-    "sha256": "c9386bec59b20761c03bf1bb2fc79fa5456ab253660d365f827858ce0c1f403f"
+    "bytes": 5557,
+    "sha256": "ef317cc8e321bc2f476e21d0b53fea2f36ead6593fb006bd46a16bf1c64dc77d"
   },
   "site.css": {
     "bytes": 26114,
