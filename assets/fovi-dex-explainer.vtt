@@ -65,9 +65,11 @@ The real robot gets no extra training.
 Successes in 50 trials were 39 for foveated, 13
 for uniform active and 12 for high-res.
 
-00:01:08.000 --> 00:01:14.000
-Humanoid vision. Galbot G1 coordinates its eyes
-and neck for binocular 3D gaze control.
+00:01:08.000 --> 00:01:10.727
+Galbot G1 coordinates its eyes and neck.
+
+00:01:10.727 --> 00:01:14.000
+As fixation depth increases, vergence decreases.
 
 00:01:14.000 --> 00:01:18.000
 A learned stereo policy picks up the cow with the

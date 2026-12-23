@@ -96,20 +96,20 @@
     "sha256": "99c489a8c85d433b48901d42dddd4e73c3d9ef1579b39460aa7a98a8f9f922e1"
   },
   "assets/fovi-dex-explainer-transcript.html": {
-    "bytes": 3537,
-    "sha256": "8f9c6ba0c381cf10ff5f2821f30c3876a63b16553b1378e59ac874ecce9897f3"
+    "bytes": 3539,
+    "sha256": "238ec3128c7447679cd454ba90e3a78cda71d3d6de537a2300c01e9d5426bef0"
   },
   "assets/fovi-dex-explainer.jpg": {
-    "bytes": 293158,
-    "sha256": "ea6b24bec104278f2752f16a1a7f773bd55c217ebda1866f020e65b94e6cbd7e"
+    "bytes": 293237,
+    "sha256": "8fc6d6d0c8658645e185813f2ffe14fe82cb63cf50c204dfda69e3bf923a18aa"
   },
   "assets/fovi-dex-explainer.mp4": {
-    "bytes": 38940849,
-    "sha256": "9b172f82b0c3ac709ef13095d04d3ac34822a2ccac049255f9eace45b033d261"
+    "bytes": 39022050,
+    "sha256": "9b6b5d68c3a4758c9a2dd6a4f19579b0a9a791f4271fcdf96d668a46a6d92c85"
   },
   "assets/fovi-dex-explainer.vtt": {
-    "bytes": 2091,
-    "sha256": "7ae30481536d5d770b96c1de27efa4ea154293b42b722c519aaf585850f2f1d4"
+    "bytes": 2124,
+    "sha256": "c2ed6bd072654c7634420fe9730060fe9a01c700d3b35afa74b97c8c7fc0a44b"
   },
   "assets/fovidex-scale.jpg": {
     "bytes": 261061,
@@ -373,7 +373,7 @@
   },
   "index.html": {
     "bytes": 69394,
-    "sha256": "739694bfc0d85b129be38d95dd215c9acf331b058c260f04747eb06fd75dfaa9"
+    "sha256": "2d744291e92a5b012866286622cffa3f7ea2373b0739f97f83d57aef4275edc4"
   },
   "learning-chart.js": {
     "bytes": 9686,
@@ -421,7 +421,7 @@
   },
   "site-version.json": {
     "bytes": 5605,
-    "sha256": "7c35973c6777ab473208df3355796cc54578d08592fd3e286c85d0e490aeb9c8"
+    "sha256": "60904ff36e86fe7aa8342c3e0aa0d14a6d004901372b8707fa902c015ea82013"
   },
   "site.css": {
     "bytes": 26114,
