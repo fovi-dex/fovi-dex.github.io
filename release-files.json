@@ -91,6 +91,10 @@
     "bytes": 657212,
     "sha256": "6f6940be0835c3ddec9199e5fc42be4cbc61ebcfd58c623fdf719366253f1780"
   },
+  "assets/fovi-dex-card.jpg": {
+    "bytes": 151125,
+    "sha256": "99c489a8c85d433b48901d42dddd4e73c3d9ef1579b39460aa7a98a8f9f922e1"
+  },
   "assets/fovi-dex-explainer-transcript.html": {
     "bytes": 3537,
     "sha256": "8f9c6ba0c381cf10ff5f2821f30c3876a63b16553b1378e59ac874ecce9897f3"
@@ -368,8 +372,8 @@
     "sha256": "09eec78e893a341d5cccb36bd279dcf95a958e99197b950e443775186f167594"
   },
   "index.html": {
-    "bytes": 68306,
-    "sha256": "6b4032d3e7814195483db48404457c23f99e6f90010642ea3f401046bae118ab"
+    "bytes": 69394,
+    "sha256": "739694bfc0d85b129be38d95dd215c9acf331b058c260f04747eb06fd75dfaa9"
   },
   "learning-chart.js": {
     "bytes": 9686,
@@ -416,8 +420,8 @@
     "sha256": "97a2cbc83bf9c5900b42eb68adf6e4feba58110e9213b7795adec6593c026201"
   },
   "site-version.json": {
-    "bytes": 5557,
-    "sha256": "ef317cc8e321bc2f476e21d0b53fea2f36ead6593fb006bd46a16bf1c64dc77d"
+    "bytes": 5605,
+    "sha256": "7c35973c6777ab473208df3355796cc54578d08592fd3e286c85d0e490aeb9c8"
   },
   "site.css": {
     "bytes": 26114,
